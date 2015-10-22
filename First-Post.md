@@ -1,0 +1,1 @@
+Here's our first entry to the blog
