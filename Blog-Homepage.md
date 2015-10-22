@@ -1,3 +1,3 @@
 Blog posts here:
 
-[First Post]
+[First Post](firstpost)
